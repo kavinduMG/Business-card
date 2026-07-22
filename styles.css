@@ -1,0 +1,24 @@
+.card {
+    background-color: #d0b8ac;
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 7px solid #efe5dc;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+.details {
+    text-align: center;
+    color: #ffffff;
+}
+
+.profile-img {
+    border: 5px solid #fbfefb;
+    width: 150px;
+}
+
+.dotted-blue {
+    
+}
